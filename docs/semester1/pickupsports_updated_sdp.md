@@ -506,7 +506,7 @@ Team 10 selected the **Scrum** methodology for PickupSports because our system s
 
 ## 8. Gantt Chart & Spring 2027 Schedule
 
-* **Full Spring 2027 Gantt Chart:** [PickupSports Verification & Validation Schedule (Google Drive)](https://drive.google.com/file/d/1dzzYIsa4a68V4SZDfOfqlKECb8_yTtGp/view?usp=sharing)
+* **Full Spring 2027 Gantt Chart:** [PickupSports Verification & Validation Schedule (Google Drive)](https://drive.google.com/file/d/1oTuK4W5GxR_aN09PhPVTgnf5iACEdQqh/view)
 
 ### Schedule Highlights
 
